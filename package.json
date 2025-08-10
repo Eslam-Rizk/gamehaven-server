@@ -1,0 +1,51 @@
+{
+  "name": "game-haven",
+  "version": "1.0.0",
+  "description": "E-commerce video game platform",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.17.1",
+    "zod": "^3.22.2"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.28.0",
+    "babel-jest": "^30.0.5",
+    "jest": "^30.0.5",
+    "mongodb-memory-server": "^10.2.0",
+    "nodemon": "^2.0.15",
+    "supertest": "^7.1.4"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "jest --forceExit --detectOpenHandles"
+  },
+  "jest": {
+    "transform": {
+      "^.+\\.js$": "babel-jest"
+    },
+    "testEnvironment": "node",
+    "setupFilesAfterEnv": [
+      "./tests/setup.js"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Eslam-Rizk/gamehaven-server.git"
+  },
+  "author": "Eslam Rizk",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Eslam-Rizk/gamehaven-server/issues"
+  },
+  "homepage": "https://github.com/Eslam-Rizk/gamehaven-server#readme"
+}
